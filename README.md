@@ -31,4 +31,4 @@ This is a modern **Weather App** built with Flutter and Dart, featuring a clean 
 
 You can download the Android APK to install and use the app on your Android device.
 
-[Download APK](https://github.com/emil799/Flutter_Weather_App/releases/tag/v1.0.0)
+[Download APK](https://github.com/emil799/Flutter-Weather-App/releases/tag/v1.0.0)
